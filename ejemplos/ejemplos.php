@@ -2,6 +2,7 @@
 
     //Mostrar texto por pantalla
     echo "Hola mundo";
+    echo "Adios";
 
     print ("Este es un mensaje que se muestra</br>");
 
